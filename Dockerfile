@@ -7,7 +7,7 @@ FROM deps AS builder
 COPY . .
 RUN bun run build:docs
 
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache ca-certificates libgcc libstdc++
 WORKDIR /app
 COPY --from=builder --chown=1000:1000 /app/build ./build
