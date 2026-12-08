@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.9](https://github.com/zedensix/ui/compare/v1.0.8...v1.0.9) (2026-12-08)
+
+### Bug Fixes
+
+* **drawer:** reset pinned-page state between tests so a leaked drawer can't break pin.test (#24) ([b3b9bbb](https://github.com/zedensix/ui/commit/b3b9bbbab31f88fd6d877662e5e7cafcd49ad8cd))
+
 ## [1.0.8](https://github.com/zedensix/ui/compare/v1.0.7...v1.0.8) (2026-11-16)
 
 ## [1.0.7](https://github.com/zedensix/ui/compare/v1.0.6...v1.0.7) (2026-11-12)
