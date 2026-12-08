@@ -1,8 +1,13 @@
-import { afterEach, describe, expect, spyOn, test } from "bun:test";
+import { afterEach, beforeEach, describe, expect, spyOn, test } from "bun:test";
 
-import { pinPage } from "#lib/components/ui/drawer/pin.js";
+import { pinPage, resetPinnedPage } from "#lib/components/ui/drawer/pin.js";
 
 describe("pinPage", () => {
+	beforeEach(() => {
+		resetPinnedPage();
+		document.body.removeAttribute("style");
+	});
+
 	afterEach(() => {
 		document.body.removeAttribute("style");
 	});
