@@ -95,3 +95,10 @@ export function pinPage(): () => void {
 		}
 	};
 }
+
+/** Forgets every holder and any pending unpin without touching the page. For tests, which share this module's state. */
+export function resetPinnedPage(): void {
+	stopWaiting?.();
+	holders = 0;
+	saved = null;
+}
