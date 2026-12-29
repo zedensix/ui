@@ -1,7 +1,7 @@
 [tools]
 bun = "1.4.4"
 go = "1.27.5"
-prek = "0.6.1"
+prek = "0.6.2"
 
 [hooks]
 postinstall = "prek install"
